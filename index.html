@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101113" />
+    <title>MedScope · TU/IOM MBBS</title>
+    <link rel="icon" href="assets/logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="cards.css" />
+  </head>
+  <body>
+    <aside></aside>
+    <button
+      class="scrim"
+      aria-label="Close navigation"
+      onclick="toggleNav()"
+    ></button>
+    <div class="workspace">
+      <header>
+        <button
+          onclick="toggleNav()"
+          class="bare"
+          aria-label="Toggle sidebar"
+          id="toggle"
+        ></button>
+        <div class="crumb">
+          TU / IOM <span>›</span> MBBS First Year <span>›</span> <b>IBMS I</b>
+        </div>
+        <button
+          class="search"
+          onclick="searchAll()"
+          aria-label="Search everything"
+        ></button>
+        <button
+          class="bare"
+          id="info"
+          onclick="sources()"
+          aria-label="Sources and methodology"
+        ></button>
+      </header>
+      <main></main>
+    </div>
+    <dialog></dialog>
+    <script src="assets/icons.js"></script>
+    <script src="data.js"></script>
+    <script src="cards.js"></script>
+    <script src="app.js"></script>
+    <script src="backup.js"></script>
+  </body>
+</html>
